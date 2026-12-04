@@ -1,13 +1,13 @@
 {% set name = "python-picard" %}
-{% set version = "0.8.1" %}
+{% set version = "0.8.3" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name | replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: 54c474a73b38e9c124f946fdd725d9ac74100f3d00f13ec208084417d0d3bb3b
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name | replace('-', '_') }}-{{ version }}.tar.gz
+  sha256: 794b62cc209facf90be577b489db191b32574e958eafb92707433221cbd33309
 
 build:
   noarch: python
